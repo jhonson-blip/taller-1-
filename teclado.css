@@ -1,0 +1,19 @@
+/* estilos para el textarea ptrincipal */ 
+#cathkey {
+    width: 300px; 
+    height: 150px;
+   border: 1px solid black;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/*estilos para el textarea sololectura*/
+#readkey {
+    width: 300px; 
+    height: 150px;
+    border: 1px solid gray;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #f5f5f5;/* color de fondo para indicar que es solo de lectura */
+    color: #555 /*color del texto para diferenciarlo*/ 
+}
